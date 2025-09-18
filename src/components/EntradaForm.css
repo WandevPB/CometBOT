@@ -1,0 +1,152 @@
+
+/* Base styles */
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: 'San Francisco', system-ui, -apple-system, sans-serif;
+  background-color: #121212;
+  color: white;
+}
+
+.form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgba(18, 18, 18, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 100, 0, 0.3);
+  border-radius: 1rem;
+  box-shadow: 0 0 30px rgba(255, 100, 0, 0.2);
+  position: relative;
+  z-index: 10;
+}
+
+h2 {
+  color: white;
+  margin-bottom: 1.5rem;
+  text-shadow: 0 0 10px rgba(255, 100, 0, 0.7);
+}
+
+strong {
+  color: #FF6400;
+}
+
+.login-tutorial {
+  background: rgba(34, 34, 34, 0.4);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-bottom: 1.5rem;
+  border-left: 3px solid #FF6400;
+  text-align: left;
+}
+
+.login-tutorial h3 {
+  color: #FF6400;
+  margin-top: 0;
+}
+
+.login-tutorial p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+  color: white;
+}
+
+/* Override MUI styles for dark theme */
+.MuiInputBase-root {
+  background-color: rgba(34, 34, 34, 0.8) !important;
+  border-color: rgba(255, 255, 255, 0.2) !important;
+  color: white !important;
+}
+
+.MuiInputLabel-root {
+  color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.MuiInputBase-root:hover {
+  border-color: #FF6400 !important;
+}
+
+.MuiButtonBase-root {
+  margin-top: 1rem !important;
+  transition: all 0.3s ease !important;
+}
+
+.MuiButtonBase-root:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 25px rgba(255, 100, 0, 0.4) !important;
+}
+
+/* Footer styling */
+.footer {
+  margin-top: 2rem;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .form-container {
+    max-width: 100%;
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+}
+
+/* Remove scrollbars everywhere */
+html, body, #root, main, div, form {
+  overflow: visible !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar,
+#root::-webkit-scrollbar,
+main::-webkit-scrollbar,
+div::-webkit-scrollbar,
+form::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.no-scroll {
+  overflow: visible !important;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none !important;
+}
+
+.no-scroll::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.glass-card {
+  overflow: visible !important;
+}
+
+.max-w-4xl {
+  max-width: 56rem !important;
+}
+
+.max-w-5xl {
+  max-width: 64rem !important;
+}
+
+.max-w-6xl {
+  max-width: 72rem !important;
+}
+
+/* Ensure fixed positioning */
+.min-h-screen {
+  height: 100vh;
+  max-height: 100vh;
+  overflow: hidden !important;
+}
+
+/* Make sure inputs don't scroll */
+input, textarea, select {
+  overflow: visible !important;
+}
